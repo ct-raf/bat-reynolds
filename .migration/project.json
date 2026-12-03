@@ -1,0 +1,9 @@
+{
+  "sites": {
+    "bat-reynolds": {
+      "previewOrg": "ct-raf",
+      "previewSite": "bat-reynolds",
+      "contentHostUrl": "https://content.da.live/ct-raf/bat-reynolds/"
+    }
+  }
+}
